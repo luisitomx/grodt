@@ -1,0 +1,14 @@
+{
+  "signals": [],
+  "config": {
+    "refreshInterval": 300000,
+    "apiEndpoints": [],
+    "websocketUrl": "ws://localhost:3001",
+    "timezone": "UTC"
+  },
+  "metadata": {
+    "version": "3.0",
+    "lastUpdated": null,
+    "totalSignals": 0
+  }
+}

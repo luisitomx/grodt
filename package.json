@@ -1,0 +1,31 @@
+{
+  "name": "grodt-backend",
+  "version": "1.0.0",
+  "description": "Trading signals dashboard backend",
+  "main": "backend-v3.js",
+  "scripts": {
+    "start": "node backend-v3.js",
+    "dev": "nodemon backend-v3.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "trading",
+    "signals",
+    "dashboard",
+    "backend"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "axios": "^1.6.2",
+    "ws": "^8.14.2",
+    "node-cron": "^3.0.3",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
